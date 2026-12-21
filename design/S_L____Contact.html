@@ -1,0 +1,250 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SŌLÉ — Contact</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="82995be93e2a7c12===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'espresso-brown': '#3B2923',
+        'warm-cream': '#F7F2E9',
+        'coffee-beige': '#D8C7B2',
+        'soft-white': '#FFFDF9',
+        'mocha-brown': '#8B6B55',
+        'primary': '#3B2923',
+        'on-primary': '#FFFDF9',
+        'primary-container': '#D8C7B2',
+        'on-primary-container': '#281812',
+        'secondary': '#8B6B55',
+        'on-secondary': '#FFFDF9',
+        'secondary-container': '#F5F0E7',
+        'on-secondary-container': '#3B2923',
+        'surface': '#F7F2E9',
+        'on-surface': '#3B2923',
+        'surface-container-lowest': '#FFFDF9',
+        'surface-container-low': '#F5F0E7',
+        'surface-container': '#D8C7B2',
+        'surface-container-high': '#CAC6BE',
+        'on-surface-variant': '#57423B',
+        'outline': '#8A726A',
+        'outline-variant': '#D8C7B2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'media-hover': '400ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../sole-homepage/SoleHomepage.html" class="flex items-baseline gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <span class="font-display text-headline-md text-on-surface tracking-wide" data-design-text-token="headline-md">SŌLÉ</span>
+          <span class="hidden sm:inline font-label text-label-sm text-on-surface-variant tracking-widest uppercase" data-design-text-token="label-sm">Café &amp; Roastery</span>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../sole-shop/SoleShop.html" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Shop</a>
+          <a href="../sole-homepage/SoleHomepage.html#collections" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Collections</a>
+          <a href="../sole-cafe-menu/SoleCafeMenu.html" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Café Menu</a>
+          <a href="../sole-about/SoleAbout.html" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Our Story</a>
+          <a href="../sole-contact/SoleContact.html" aria-current="page" class="font-label text-label-lg text-on-surface border-b-2 border-primary pb-0.5" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search coffee and café essentials" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+          </button>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+            <span class="absolute -top-0.5 -right-0.5 min-w-[20px] h-5 px-1 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section lg:py-section-lg bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Contact Info -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-md text-on-surface-variant uppercase tracking-widest" data-design-text-token="label-md">Get in Touch</span>
+          <h1 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">We’d love to hear from you.</h1>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Questions about an online order, wholesale beans, or private café tastings? Send us a note and our team will reply within one business day.
+          </p>
+
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Customer Support</span>
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">hello@solecoffee.com</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Flagship Café</span>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">214 Rue Saint-Honoré · Daily 7:30 AM – 6:00 PM</span>
+            </div>
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="#contact-form" class="font-label text-label-md text-on-surface underline underline-offset-4 hover:text-on-surface-variant" data-design-text-token="label-md">Instagram</a>
+              <a href="#contact-form" class="font-label text-label-md text-on-surface underline underline-offset-4 hover:text-on-surface-variant" data-design-text-token="label-md">Pinterest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="lg:col-span-7 bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-xl">
+          <form id="contact-form" class="flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full Name</span>
+                <input type="text" required placeholder="Camille Laurent" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email Address</span>
+                <input type="email" required placeholder="camille@example.com" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Topic</span>
+              <select class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                <option>Order &amp; Shipping Support</option>
+                <option>Coffee Beans &amp; Brewing Advice</option>
+                <option>Café &amp; Private Events</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Message</span>
+              <textarea rows="4" required placeholder="How can we help?" class="rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+            </label>
+
+            <div class="flex items-center justify-between gap-gutter-md">
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change hover:bg-secondary">
+                <span data-design-text-token="label-lg">Send Message</span>
+              </button>
+              <p id="contact-status" hidden class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Thank you. Your note has been sent to SŌLÉ.
+              </p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer (Shared Shell) -->
+    <footer class="bg-primary text-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-display text-headline-lg-mobile md:text-headline-lg text-soft-white" data-design-text-token="headline-lg">SŌLÉ</span>
+          <p class="font-body text-body-md text-warm-cream/85 max-w-sm text-pretty" data-design-text-token="body-md">
+            A little moment, a little magic. Specialty coffee beans, cold brews, and café essentials crafted for slow mornings.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-coffee-beige uppercase tracking-widest" data-design-text-token="label-md">Explore</h3>
+          <a href="../sole-shop/SoleShop.html" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Shop Coffee</a>
+          <a href="../sole-homepage/SoleHomepage.html#collections" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Collections</a>
+          <a href="../sole-cafe-menu/SoleCafeMenu.html" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Café Menu</a>
+          <a href="../sole-about/SoleAbout.html" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Our Story</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-coffee-beige uppercase tracking-widest" data-design-text-token="label-md">Visit &amp; Contact</h3>
+          <p class="font-body text-body-sm text-warm-cream" data-design-text-token="body-sm">214 Rue Saint-Honoré · Open Daily 7:30 AM – 6:00 PM</p>
+          <p class="font-body text-body-sm text-warm-cream" data-design-text-token="body-sm">hello@solecoffee.com</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl mt-section-sm pt-gutter-lg border-t border-warm-cream/20 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-warm-cream/75" data-design-text-token="body-sm">© 2026 SŌLÉ Coffee &amp; Café. All rights reserved.</p>
+        <p class="font-body text-body-sm text-warm-cream/75" data-design-text-token="body-sm">Pronounced So-lay</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('contact-status').hidden = false;
+      e.target.reset();
+    });
+  </script>
+
+
+</body></html>

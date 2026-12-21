@@ -1,0 +1,6 @@
+{
+  "name": "SŌLÉ — Café & Roastery",
+  "description": "Specialty coffee beans, cold brews, brewing essentials, café menu, and roastery story for SŌLÉ Café & Roastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

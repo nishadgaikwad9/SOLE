@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@theme {
+  /* SŌLÉ Brand Palette */
+  --color-espresso-brown: #3B2923;
+  --color-warm-cream: #F7F2E9;
+  --color-coffee-beige: #D8C7B2;
+  --color-soft-white: #FFFDF9;
+  --color-mocha-brown: #8B6B55;
+
+  /* Semantic Color Tokens */
+  --color-primary: #3B2923;
+  --color-on-primary: #FFFDF9;
+  --color-primary-container: #D8C7B2;
+  --color-on-primary-container: #281812;
+  --color-secondary: #8B6B55;
+  --color-on-secondary: #FFFDF9;
+  --color-secondary-container: #F5F0E7;
+  --color-on-secondary-container: #3B2923;
+  --color-surface: #F7F2E9;
+  --color-on-surface: #3B2923;
+  --color-surface-container-lowest: #FFFDF9;
+  --color-surface-container-low: #F5F0E7;
+  --color-surface-container: #D8C7B2;
+  --color-surface-container-high: #CAC6BE;
+  --color-on-surface-variant: #57423B;
+  --color-outline: #8A726A;
+  --color-outline-variant: #D8C7B2;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "DM Sans", system-ui, sans-serif;
+
+  /* Spacing Scale matching Stitch tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section: 72px;
+  --spacing-section-lg: 96px;
+
+  /* Radius Scale */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Transitions */
+  --ease-state-change: ease-out;
+  --ease-media-hover: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F2E9;
+    color: #3B2923;
+  }
+
+  body {
+    font-family: "DM Sans", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition-property: color, background-color, border-color, opacity, transform;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out;
+  }
+}
+
+.text-display-lg {
+  font-size: clamp(2.5rem, 4.8vw, 4rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+.text-display-md {
+  font-size: clamp(1.85rem, 3.4vw, 3rem);
+  line-height: 1.16;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+}
+
+.text-headline-lg {
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  font-weight: 500;
+}
+
+.text-headline-md {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 500;
+}
+
+.text-title-lg {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+}
+
+.text-title-md {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  letter-spacing: 0.01em;
+  font-weight: 500;
+}
+
+.text-body-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.01em;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.025em;
+  font-weight: 500;
+}
+
+.text-label-md {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+.text-label-sm {
+  font-size: 0.75rem;
+  line-height: 0.875rem;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes drawerSlideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-drawer-in {
+  animation: drawerSlideIn 260ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 220ms ease-out forwards;
+}

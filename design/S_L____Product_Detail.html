@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SŌLÉ — Signature Coffee Beans</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="82995be93e2a7c12===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'espresso-brown': '#3B2923',
+        'warm-cream': '#F7F2E9',
+        'coffee-beige': '#D8C7B2',
+        'soft-white': '#FFFDF9',
+        'mocha-brown': '#8B6B55',
+        'primary': '#3B2923',
+        'on-primary': '#FFFDF9',
+        'primary-container': '#D8C7B2',
+        'on-primary-container': '#281812',
+        'secondary': '#8B6B55',
+        'on-secondary': '#FFFDF9',
+        'secondary-container': '#F5F0E7',
+        'on-secondary-container': '#3B2923',
+        'surface': '#F7F2E9',
+        'on-surface': '#3B2923',
+        'surface-container-lowest': '#FFFDF9',
+        'surface-container-low': '#F5F0E7',
+        'surface-container': '#D8C7B2',
+        'surface-container-high': '#CAC6BE',
+        'on-surface-variant': '#57423B',
+        'outline': '#8A726A',
+        'outline-variant': '#D8C7B2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'media-hover': '400ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../sole-homepage/SoleHomepage.html" class="flex items-baseline gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <span class="font-display text-headline-md text-on-surface tracking-wide" data-design-text-token="headline-md">SŌLÉ</span>
+          <span class="hidden sm:inline font-label text-label-sm text-on-surface-variant tracking-widest uppercase" data-design-text-token="label-sm">Café &amp; Roastery</span>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../sole-shop/SoleShop.html" class="font-label text-label-lg text-on-surface border-b-2 border-primary pb-0.5" data-design-text-token="label-lg">Shop</a>
+          <a href="../sole-homepage/SoleHomepage.html#collections" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Collections</a>
+          <a href="../sole-cafe-menu/SoleCafeMenu.html" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Café Menu</a>
+          <a href="../sole-about/SoleAbout.html" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Our Story</a>
+          <a href="../sole-contact/SoleContact.html" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search coffee and café essentials" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="cart-open-btn" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+            <span id="cart-count-badge" class="absolute -top-0.5 -right-0.5 min-w-[20px] h-5 px-1 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- Product Detail Split -->
+      <section class="py-section bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-on-surface-variant">
+            <a href="../sole-shop/SoleShop.html" class="hover:text-on-surface" data-design-text-token="label-md">Shop</a>
+            <span>/</span>
+            <a href="../sole-shop/SoleShop.html" class="hover:text-on-surface" data-design-text-token="label-md">Coffee Beans</a>
+            <span>/</span>
+            <span class="text-on-surface" data-design-text-token="label-md">SŌLÉ Signature Coffee Beans</span>
+          </nav>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Left: Gallery -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <div class="aspect-[4/5] rounded-lg overflow-hidden bg-surface-container border border-outline-variant">
+                <img id="main-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCaP07YSu0nehO4J6Z0xb6LbUUhZpcPuctZytrS6YA3PO9qVef-B0uL_LNTEDg_cgSar_BxT4CPd7kY9OpTETroWqNzc-Y0kCssWa3FyrnZSBY--HveBDn00PBe_Us-kgR-5zBWREtgbu6Kvx8BkCr4yfQDJnVkr-a_G9zl9IN8nCZ7IEG1A1jDCwZFM4PZ0Gy3Xgb6eKx3oYgQvbGb3iDj0qkojapm4eP0oHlbTWNiZtr-2AA_6KEBq8_agQSu" alt="SŌLÉ Signature Coffee Beans bag" class="w-full h-full object-cover" data-stitch-original-src="894362c617a14ae5===../../images/prod_signature_beans.jpg">
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-md">
+                <button type="button" data-thumb="../../images/prod_signature_beans.jpg" class="aspect-square rounded-md overflow-hidden border-2 border-primary bg-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaP07YSu0nehO4J6Z0xb6LbUUhZpcPuctZytrS6YA3PO9qVef-B0uL_LNTEDg_cgSar_BxT4CPd7kY9OpTETroWqNzc-Y0kCssWa3FyrnZSBY--HveBDn00PBe_Us-kgR-5zBWREtgbu6Kvx8BkCr4yfQDJnVkr-a_G9zl9IN8nCZ7IEG1A1jDCwZFM4PZ0Gy3Xgb6eKx3oYgQvbGb3iDj0qkojapm4eP0oHlbTWNiZtr-2AA_6KEBq8_agQSu" alt="Bag front view" class="w-full h-full object-cover" data-stitch-original-src="894362c617a14ae5===../../images/prod_signature_beans.jpg">
+                </button>
+                <button type="button" data-thumb="../../images/col_roasted_beans.jpg" class="aspect-square rounded-md overflow-hidden border border-outline-variant bg-surface-container hover:border-secondary">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPQ5H2UyNVGvCZx9THYZAq_bVXtkCzRmsoQB7Xf9Hz4l6Y96omSA5iktcvdUEOHr9yCimGUg2A5--AVNGXSjXqjPF3vZLx13Cix_X-T10OKbc-9-xVpc3BdnKbybW9YQEkpOTZv3TeqJz_8_Fx4PtG36lyVwlGOSXWqKUXIPQvGPLgsuHAWvnxQi1WDvIkMYfnzjGx8ux_uY8myX1yMvA4eS6ccf8yeZEzKn22n3j7BKeR2S7fC1Kr2tAt" alt="Whole roasted Arabica beans" class="w-full h-full object-cover" data-stitch-original-src="d9e9645b26e0d6b2===../../images/col_roasted_beans.jpg">
+                </button>
+                <button type="button" data-thumb="../../images/hero_cafe_pour.jpg" class="aspect-square rounded-md overflow-hidden border border-outline-variant bg-surface-container hover:border-secondary">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDf00DEQSaVDvy7WzVKf1N6gNLMCMWdSFSOQIjG5M33WN1GUqkR-A6tvloqAFiE4Om-BJPQsIdTCOFo9AqPZFpG3CYZOG5Lcxxi0NZZRIXcrANDAq9c3svwOFZSpjg3tmg9bzzKBxvfyl0fuefpFe_AU38W8B4WQnwtXyapuYiHMq89A73pra_TjeNf0SwiTmGN9gmiOA9DaFK2LSaOsACWYle8CW9mr0R9oe9nvJSaTPikhEaoVyRP" alt="Brewed espresso pour" class="w-full h-full object-cover" data-stitch-original-src="1a17f209b25f2e95===../../images/hero_cafe_pour.jpg">
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Info & Purchase Controls -->
+            <div class="lg:col-span-6 lg:pl-gutter-lg flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-on-surface-variant uppercase tracking-widest" data-design-text-token="label-md">Single-Origin &amp; House Blend</span>
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h1 class="font-display text-display-md-mobile md:text-display-md text-on-surface" data-design-text-token="display-md">SŌLÉ Signature Beans</h1>
+                  <span id="pdp-price" class="font-headline text-headline-md text-on-surface tabular-nums shrink-0" data-design-text-token="headline-md">$24.00</span>
+                </div>
+              </div>
+
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Our flagship medium roast crafted for velvety espresso and balanced morning pour-over. Expect warm notes of salted caramel, toasted hazelnut, and a lingering dark cacao finish.
+              </p>
+
+              <!-- Coffee Roast Info -->
+              <div class="grid grid-cols-3 gap-gutter-md py-gutter-md border-y border-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Roast Level</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Medium</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Origin</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Colombia &amp; Brazil</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Tasting Notes</span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Caramel, Hazelnut</span>
+                </div>
+              </div>
+
+              <!-- Available Sizes -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Bag Size</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button type="button" data-size="250g" data-price="24.00" class="size-btn rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-xs font-label text-label-md" data-design-text-token="label-md">250g · $24.00</button>
+                  <button type="button" data-size="500g" data-price="44.00" class="size-btn rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-gutter-lg py-gutter-xs font-label text-label-md hover:border-secondary" data-design-text-token="label-md">500g · $44.00</button>
+                  <button type="button" data-size="1kg" data-price="78.00" class="size-btn rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-gutter-lg py-gutter-xs font-label text-label-md hover:border-secondary" data-design-text-token="label-md">1kg · $78.00</button>
+                </div>
+              </div>
+
+              <!-- Grind Selection -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Grind</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button type="button" class="grind-btn rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-xs font-label text-label-md" data-design-text-token="label-md">Whole Bean</button>
+                  <button type="button" class="grind-btn rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-gutter-lg py-gutter-xs font-label text-label-md hover:border-secondary" data-design-text-token="label-md">Espresso</button>
+                  <button type="button" class="grind-btn rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-gutter-lg py-gutter-xs font-label text-label-md hover:border-secondary" data-design-text-token="label-md">Pour-Over</button>
+                  <button type="button" class="grind-btn rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-gutter-lg py-gutter-xs font-label text-label-md hover:border-secondary" data-design-text-token="label-md">French Press</button>
+                </div>
+              </div>
+
+              <!-- Add to Cart CTA -->
+              <div class="pt-gutter-xs">
+                <button id="pdp-add-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change hover:bg-secondary">
+                  <span data-design-text-token="label-lg">Add to Cart — $24.00</span>
+                </button>
+              </div>
+
+              <!-- Brewing Instructions -->
+              <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+                <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Brewing Instructions</h2>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  For pour-over: use 18g freshly ground coffee to 300ml water at 93°C (200°F). Bloom for 45 seconds, then pour slowly in concentric circles for a 2:45 total brew time.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Products -->
+      <section class="py-section bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Pairs Beautifully With</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg items-stretch">
+            <a href="../sole-shop/SoleShop.html" class="group h-full bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md flex flex-col gap-gutter-md hover:border-secondary">
+              <div class="aspect-[3/4] rounded-md overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKKGqZEJzLKNStgt97d_s5PZN_hVksWnJ7YPAf9bti9dTp5QlPVeTRb3I9bttNeH9gFdY1iqwug1yrcO6ulZ4aJxK7c9WHGn7-tnGevedNqRe4FZUa8Fldy0AL8RjdDulvujjHagDlWDQ_3LXCdtuRrzcE3tz5UqBBUNwiyD4ndj2pL9d25z39DRor-fPm0N-LWnr8USdoq3Fx8RBAn68YeNaSGTNqngkrAUBZe7iPcIVZMzFGBeDImfwe" alt="Premium Ceramic Mug" class="w-full h-full object-cover transition-transform duration-media-hover group-hover:scale-[1.03]" data-stitch-original-src="93580efb39d383c7===../../images/prod_ceramic_mug.jpg">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Premium Ceramic Mug</h3>
+                <span class="font-body text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">$28.00</span>
+              </div>
+            </a>
+
+            <a href="../sole-shop/SoleShop.html" class="group h-full bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md flex flex-col gap-gutter-md hover:border-secondary">
+              <div class="aspect-[3/4] rounded-md overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCAck4BJU7Tog7EgmSBoBYhNohV8c9psVEYM5qmMsK8my65FmTTf7Bj-laP243Atd5yU62rjKqRSB4bB1DbeNzhSeXDFbEuTQ9UL2Lhx7E7PEUEn69koqON3e3sIaITKruAhzsTRNB-2YOoWvR6ZdDgerNVUJLb0XCoCh9XN-tf_0UPC8aHypX0d3PQPsBX2QOJ7gwd4w3s1hUFtvT1bFaggAtpmsrlPe7nv3hEhsEDj_UDQcArrjb3BSFeSQ" alt="Atelier Pour-Over Kit" class="w-full h-full object-cover transition-transform duration-media-hover group-hover:scale-[1.03]" data-stitch-original-src="0624963fb730b7f5===../../images/prod_pour_over_kit.jpg">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Atelier Pour-Over Kit</h3>
+                <span class="font-body text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">$64.00</span>
+              </div>
+            </a>
+
+            <a href="../sole-shop/SoleShop.html" class="group h-full bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md flex flex-col gap-gutter-md hover:border-secondary">
+              <div class="aspect-[3/4] rounded-md overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUuRJSgHAoj_5IDGfFnCgjMxyO_o3uImZyWVSWPjp_iIfPeAwHBrbqAfyrJDosOhS0rnVtPsUEFfpLDdIK_4BnDj0H4Ua237eLf_yD1_3T3WdAHls1I9LuVHMn0jCtygEKbGHwR6IkYxlRJ4C0zO67Dk6697MhJI21sE6Pcj_yVUCR3nLqPP_z4AvUnBiJCm-ieqGnrowmhAXiyEuhwZyx0LD9lCXuIdRPOgmtWUYfzoyhzLsKWXYaeA" alt="Classic Cold Brew" class="w-full h-full object-cover transition-transform duration-media-hover group-hover:scale-[1.03]" data-stitch-original-src="0c322f06c5c6cb87===../../images/prod_cold_brew.jpg">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Classic Cold Brew</h3>
+                <span class="font-body text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">$18.00</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shared Shell) -->
+    <footer class="bg-primary text-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-display text-headline-lg-mobile md:text-headline-lg text-soft-white" data-design-text-token="headline-lg">SŌLÉ</span>
+          <p class="font-body text-body-md text-warm-cream/85 max-w-sm text-pretty" data-design-text-token="body-md">
+            A little moment, a little magic. Specialty coffee beans, cold brews, and café essentials crafted for slow mornings.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-coffee-beige uppercase tracking-widest" data-design-text-token="label-md">Explore</h3>
+          <a href="../sole-shop/SoleShop.html" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Shop Coffee</a>
+          <a href="../sole-homepage/SoleHomepage.html#collections" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Collections</a>
+          <a href="../sole-cafe-menu/SoleCafeMenu.html" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Café Menu</a>
+          <a href="../sole-about/SoleAbout.html" class="font-body text-body-sm text-warm-cream hover:text-soft-white" data-design-text-token="body-sm">Our Story</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-coffee-beige uppercase tracking-widest" data-design-text-token="label-md">Visit &amp; Contact</h3>
+          <p class="font-body text-body-sm text-warm-cream" data-design-text-token="body-sm">214 Rue Saint-Honoré · Open Daily 7:30 AM – 6:00 PM</p>
+          <p class="font-body text-body-sm text-warm-cream" data-design-text-token="body-sm">hello@solecoffee.com</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl mt-section-sm pt-gutter-lg border-t border-warm-cream/20 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-warm-cream/75" data-design-text-token="body-sm">© 2026 SŌLÉ Coffee &amp; Café. All rights reserved.</p>
+        <p class="font-body text-body-sm text-warm-cream/75" data-design-text-token="body-sm">Pronounced So-lay</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      let currentPrice = '24.00';
+      let count = 0;
+      const badge = document.getElementById('cart-count-badge');
+      const pdpPrice = document.getElementById('pdp-price');
+      const addBtn = document.getElementById('pdp-add-btn');
+
+      document.querySelectorAll('[data-thumb]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('main-product-img').src = btn.getAttribute('data-thumb');
+        });
+      });
+
+      document.querySelectorAll('.size-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.size-btn').forEach(b => {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('border', 'border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+          });
+          btn.classList.remove('border', 'border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+          btn.classList.add('bg-primary', 'text-on-primary');
+          currentPrice = btn.getAttribute('data-price');
+          pdpPrice.textContent = '$' + currentPrice;
+          addBtn.querySelector('[data-design-text-token]').textContent = 'Add to Cart — $' + currentPrice;
+        });
+      });
+
+      document.querySelectorAll('.grind-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.grind-btn').forEach(b => {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('border', 'border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+          });
+          btn.classList.remove('border', 'border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+          btn.classList.add('bg-primary', 'text-on-primary');
+        });
+      });
+
+      addBtn.addEventListener('click', () => {
+        count += 1;
+        badge.textContent = String(count);
+        const span = addBtn.querySelector('[data-design-text-token]');
+        span.textContent = 'Added to Bag';
+        setTimeout(() => { span.textContent = 'Add to Cart — $' + currentPrice; }, 1200);
+      });
+    })();
+  </script>
+
+
+</body></html>
